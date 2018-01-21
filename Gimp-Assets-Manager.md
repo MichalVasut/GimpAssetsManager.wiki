@@ -1,5 +1,5 @@
 # Gimp Assets Manager
 ## Analysis
-Details of Analysis
+[Analysis](Analysis)
 ## Design
 ## Implementation
